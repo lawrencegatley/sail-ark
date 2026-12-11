@@ -1,0 +1,23 @@
+{
+  "name": "kestrel",
+  "description": "A made-up system around an orange-yellow dwarf star. Asteroid phases are drawn from the world seed.",
+  "star": {"name": "Kestrel", "mass_solar": 0.92, "luminosity_solar": 0.78, "radius_solar": 0.90},
+  "bodies": [
+    {"name": "Cinder",    "kind": "rocky",     "a_au": 0.38, "mass_kg": 3.1e23, "radius_km": 2600,  "phase_deg": 40},
+    {"name": "Verdance",  "kind": "ocean",     "a_au": 0.88, "mass_kg": 5.4e24, "radius_km": 6100,  "phase_deg": 0},
+    {"name": "Lantern",   "kind": "moon",      "parent": "Verdance", "a_km": 310000, "mass_kg": 4.0e22, "radius_km": 1500, "phase_deg": 90},
+    {"name": "Tallow",    "kind": "rocky",     "a_au": 1.45, "mass_kg": 7.0e23, "radius_km": 3500,  "phase_deg": 200},
+    {"name": "Burr",      "kind": "moon",      "parent": "Tallow", "a_km": 9800,  "mass_kg": 1.2e16, "radius_km": 12, "phase_deg": 10},
+    {"name": "Thistle",   "kind": "moon",      "parent": "Tallow", "a_km": 21000, "mass_kg": 2.0e15, "radius_km": 7,  "phase_deg": 250},
+    {"name": "Ostrander", "kind": "asteroid",  "a_au": 2.55, "mass_kg": 8.0e20, "radius_km": 460},
+    {"name": "Pell",      "kind": "asteroid",  "a_au": 2.71, "mass_kg": 2.4e20, "radius_km": 270},
+    {"name": "Quill",     "kind": "asteroid",  "a_au": 2.93, "mass_kg": 3.0e19, "radius_km": 140},
+    {"name": "Mott",      "kind": "asteroid",  "a_au": 3.08, "mass_kg": 6.0e18, "radius_km": 80},
+    {"name": "Brume",     "kind": "gas_giant", "a_au": 5.10, "mass_kg": 1.6e27, "radius_km": 66000, "phase_deg": 120},
+    {"name": "Ember",     "kind": "moon",      "parent": "Brume", "a_km": 420000,  "mass_kg": 8.5e22, "radius_km": 1800, "phase_deg": 0},
+    {"name": "Cairn",     "kind": "moon",      "parent": "Brume", "a_km": 690000,  "mass_kg": 4.6e22, "radius_km": 1550, "phase_deg": 130},
+    {"name": "Frost",     "kind": "moon",      "parent": "Brume", "a_km": 1050000, "mass_kg": 1.4e23, "radius_km": 2600, "phase_deg": 260},
+    {"name": "Hollow",    "kind": "ice_giant", "a_au": 11.6, "mass_kg": 9.0e25, "radius_km": 24500, "phase_deg": 300},
+    {"name": "Ward",      "kind": "moon",      "parent": "Hollow", "a_km": 370000, "mass_kg": 2.1e22, "radius_km": 1350, "phase_deg": 45}
+  ]
+}

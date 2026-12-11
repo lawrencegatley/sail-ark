@@ -1,0 +1,52 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #05070d;
+  color: #dfe6f2;
+  font: 14px/1.4 system-ui, sans-serif;
+}
+
+#view { position: absolute; inset: 0; }
+#view canvas { display: block; cursor: grab; }
+
+#labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.label {
+  position: absolute; left: 0; top: 0;
+  font-size: 12px; white-space: nowrap; color: #9fb0c8;
+  text-shadow: 0 0 3px #000;
+}
+.label-star { color: #ffd27a; }
+.label-ship { color: #ffe066; font-weight: 600; }
+.label-moon, .label-asteroid { font-size: 11px; color: #7d8aa0; }
+
+#hud {
+  position: absolute; top: 0; left: 0; right: 0;
+  display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  padding: 8px 12px;
+  background: rgba(10, 14, 24, 0.85);
+  border-bottom: 1px solid #1f2a3d;
+}
+#date { min-width: 150px; font-weight: 600; }
+#status { color: #e0a060; }
+#speeds { display: inline-flex; gap: 4px; }
+
+button {
+  background: #18223a; color: #dfe6f2;
+  border: 1px solid #2c3a52; border-radius: 4px;
+  padding: 4px 10px; font: inherit; cursor: pointer;
+}
+button:hover { background: #22304f; }
+button:disabled { opacity: 0.4; cursor: default; }
+button.active { background: #3a5a8c; border-color: #5a7ab0; }
+
+#info {
+  position: absolute; right: 12px; top: 56px; width: 240px;
+  padding: 10px 14px;
+  background: rgba(10, 14, 24, 0.9);
+  border: 1px solid #1f2a3d; border-radius: 6px;
+}
+#info h2 { margin: 0 0 6px; font-size: 16px; }
+#info dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0; }
+#info dt { color: #7d8aa0; }
+#info dd { margin: 0; }
